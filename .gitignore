@@ -1,0 +1,66 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Java
+*.class
+.gradle/
+target/
+out/
+
+# JavaScript and common build outputs
+node_modules/
+.next/
+coverage/
+dist/
+build/
+*.log
+
+# Local databases: keep schema and safe samples separately
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Private local data
+/data/private/*
+!/data/private/.gitkeep
+
+# Keep generated submission exports out of repository history
+/submission/*
+!/submission/README.md
+
+# Large video files
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.mkv
+
+# Temporary office files
+~$*
